@@ -1,6 +1,9 @@
 ![Header](https://codingcando.com/blog/media/f83e22273905f19e882eab3667f6a7c9267ff135848b62c9450f4e7c1d2771c7.jpeg)
 
-# Starfish OS
+**[Check out the updated version that I have since continued in grad school](https://github.com/BenCarter44/StarfishOS)**
+
+
+# Starfish OS - Undergraduate Capstone Version
 A highly tolerant distributed network! Like a Starfish: No central brain, cut it in half, it stays alive! Rethinking distributed computing. Welcome to the Starfish-Network
 
 Creating a "virtualized computer" that can run on hundreds of nodes, with the nodes constantly going in and out. This virtualized computer has highly tolerant storage, can execute processes, and has I/O. This also will be completely decentralized, as opposed to a common technique of having a "master" server. All nodes are "treated the same"
