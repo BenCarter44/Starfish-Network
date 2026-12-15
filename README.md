@@ -1,4 +1,4 @@
-![Header](https://codingcando.com/blog/media/f83e22273905f19e882eab3667f6a7c9267ff135848b62c9450f4e7c1d2771c7.jpeg)
+![Header](https://codingcando.com/blog/media/688d6ab8ddd5d499c0c404a6bf27d4add85c0c3f0a78b8330fbd493556654fc4.jpg)
 
 **[Check out the updated version that I have since continued in grad school](https://github.com/BenCarter44/StarfishOS)**
 
